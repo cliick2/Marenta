@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marenta | El mar explicado: mareas, corrientes, vida marina y seguridad en la playa</title>
+<meta name="description" content="Marenta es un espacio de lectura independiente sobre el mar: cómo funcionan las mareas y las corrientes, qué vive en la costa y cómo disfrutar la playa con seguridad. An independent reading space about the sea.">
+
+<!-- Google AdSense / Google Ads script: pega aquí tu código / paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--navy:#0B3C5D;--sea:#1CA3C4;--sea-d:#0E7C97;--foam:#EEF7FA;--coral:#FF7F5C;--white:#fff;--text:#1F3A4A;--muted:#56717F;--line:#D5E6EC;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.8;font-size:17.5px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--sea-d)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2,h3{font-family:'Spectral',Georgia,serif;font-weight:700;line-height:1.15;color:var(--navy)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:800px}
+.en{font-style:italic;color:var(--muted);font-size:.95em}
+header{position:absolute;top:0;left:0;right:0;z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;height:82px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.brand span{font-family:'Spectral',serif;font-weight:700;font-size:1.75rem}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:#E6F4F9;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;background:var(--navy) url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1900&q=80') center/cover no-repeat;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,60,93,.88) 0%,rgba(11,60,93,.45) 60%,rgba(11,60,93,.2) 100%)}
+.hero .wrap{position:relative;padding-top:80px;padding-bottom:60px}
+.hero h1{color:#fff;font-size:clamp(2.6rem,6vw,5rem);max-width:760px;margin-bottom:16px}
+.hero p{max-width:600px;font-size:1.15rem;color:#E4F2F8;margin-bottom:10px}
+.hero .en{color:#BFE0EC;margin-bottom:28px}
+.btn{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;padding:15px 32px;border-radius:50px;font-weight:600;transition:background .2s}
+.btn:hover{background:#ec6a45}
+section{padding:84px 0}
+.tint{background:var(--foam)}
+.sec-head{max-width:720px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(2rem,3.4vw,2.8rem)}
+.intro p{margin-bottom:18px;color:var(--muted)}
+.short{background:var(--foam);border-left:4px solid var(--sea);border-radius:0 var(--r) var(--r) 0;padding:16px 20px;margin-top:8px;color:var(--text);font-size:.97rem}
+.short b{color:var(--sea-d)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cd{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;border-top:5px solid var(--sea)}
+.cd:nth-child(2){border-top-color:var(--navy)}
+.cd:nth-child(3){border-top-color:var(--coral)}
+.cd:nth-child(4){border-top-color:#58C2A5}
+.cd h3{font-size:1.4rem;margin-bottom:2px}
+.cd small{display:block;color:var(--sea-d);font-weight:600;font-size:.85rem;margin-bottom:10px;font-style:italic}
+.cd p{font-size:.96rem;color:var(--muted);line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#9cc9d8}
+.pic img{width:100%;height:100%;min-height:430px;object-fit:cover}
+.split h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:16px}
+.split p{color:var(--muted);margin-bottom:16px}
+.tide{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px;max-width:820px;margin:0 auto}
+.tide svg{width:100%;height:auto;display:block}
+.tide p{margin:14px 0 0;color:var(--muted);font-size:.95rem;text-align:center}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:660px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.96rem;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:600}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--navy)}
+td i{display:block;color:var(--muted);font-size:.88rem}
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.safe div{padding:18px 0 18px 42px;border-bottom:1px solid var(--line);position:relative}
+.safe div::before{content:"";position:absolute;left:4px;top:29px;width:14px;height:7px;border-left:3px solid var(--sea);border-bottom:3px solid var(--sea);transform:rotate(-45deg)}
+.safe h3{font-size:1.25rem;margin-bottom:2px}
+.safe p{color:var(--muted);font-size:.96rem;margin:0}
+.habits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hb{background:var(--navy);color:#CFE6EF;border-radius:var(--r);padding:30px 26px}
+.hb h3{color:#fff;font-size:1.4rem;margin-bottom:8px}
+.hb p{font-size:.96rem}
+.hb .en{color:#9DC9DA;display:block;margin-top:8px;font-size:.9rem}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#9cc9d8}
+.gal img{width:100%;height:270px;object-fit:cover}
+.gal figcaption{font-size:.92rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--coral)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--foam);border:1px solid var(--line);border-left:5px solid var(--sea);border-radius:var(--r);padding:30px 34px}
+.disclaimer h3{font-size:1.5rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+footer{background:var(--navy);color:#A9CAD8;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:430px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero{min-height:80vh}
+.intro,.split{grid-template-columns:1fr;gap:30px}
+.split.flip .pic{order:0}
+.cards{grid-template-columns:1fr 1fr}
+.safe,.habits,.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:280px}
+section{padding:56px 0}
+}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Marenta, inicio">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1CA3C4"/><path d="M6 22c4-5 8-5 12 0s8 5 12 0 4-3 4-3M6 29c4-5 8-5 12 0s8 5 12 0 4-3 4-3" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="26" cy="11" r="3" fill="#FF7F5C"/></svg>
+      <span>Marenta</span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre nosotros</a></li>
+        <li><a href="#ideas">Ideas del mar</a></li>
+        <li><a href="#mareas">Mareas</a></li>
+        <li><a href="#playa">Playa segura</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<div class="hero">
+  <div class="wrap">
+    <h1>El mar nos enseña a mirar despacio.</h1>
+    <p>Marenta es un espacio de lectura independiente sobre el mar. Explicamos con palabras sencillas cómo funcionan las mareas y las corrientes, qué vive en la costa y cómo disfrutar de la playa con tranquilidad y seguridad.</p>
+    <p class="en" lang="en">An independent reading space about the sea: tides, currents, marine life and beach safety, explained simply.</p>
+    <a class="btn" href="#sobre">Empezar a leer</a>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap intro">
+    <h2>Por qué existe Marenta</h2>
+    <div>
+      <p>El mar cubre la mayor parte de nuestro planeta y, aun así, muchas personas lo conocen solo desde la orilla, en vacaciones. Vemos las olas, sentimos la sal en la piel, pero casi nunca nos preguntamos por qué sube y baja el agua, de dónde vienen las corrientes o qué vida se esconde entre las rocas.</p>
+      <p>Marenta nació para responder esas preguntas con calma. Cada artículo trata una sola idea, en un lenguaje claro y cercano, para que cualquiera pueda entenderla sin necesidad de conocimientos previos de ciencia.</p>
+      <p>No vendemos viajes, excursiones ni productos, y no ofrecemos asesoramiento profesional. Solo compartimos información general, con el deseo de que el mar se disfrute con más curiosidad y más respeto.</p>
+      <div class="short" lang="en"><b>In short:</b> Marenta explains the sea in plain language. We do not sell trips, tours or products; we simply share general knowledge about the ocean.</div>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="ideas" class="tint" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Cuatro ideas para entender el océano</h2>
+      <p>Cada una abre una puerta distinta al mundo marino. <span class="en" lang="en">Four ideas, four doors into the ocean.</span></p>
+    </div>
+    <div class="cards">
+      <div class="cd"><h3>Las mareas</h3><small lang="en">Tides</small><p>El agua sube y baja a lo largo del día, sobre todo por la atracción de la Luna y del Sol sobre los océanos.</p></div>
+      <div class="cd"><h3>Las corrientes</h3><small lang="en">Currents</small><p>Son grandes ríos dentro del mar que mueven el agua, el calor y los nutrientes de un lugar a otro.</p></div>
+      <div class="cd"><h3>Las olas</h3><small lang="en">Waves</small><p>Nacen casi siempre por el viento. Cuanto más fuerte y más tiempo sopla, mayores pueden llegar a ser.</p></div>
+      <div class="cd"><h3>La vida marina</h3><small lang="en">Marine life</small><p>Desde el plancton diminuto hasta las ballenas, el mar sostiene una red de vida enorme y delicada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mareas">
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Ola rompiendo en la orilla del mar" loading="lazy"></div>
+    <div>
+      <h2>¿Por qué suben y bajan las mareas?</h2>
+      <p>La Luna atrae con su gravedad el agua de los océanos y crea una especie de «abultamiento» de agua que se desplaza a medida que la Tierra gira. Por eso, en la mayoría de las costas, el nivel del mar sube y baja aproximadamente dos veces al día.</p>
+      <p>El Sol también influye. Cuando el Sol y la Luna se alinean, en luna nueva y luna llena, las mareas son más amplias. Cuando forman un ángulo, en cuarto creciente y menguante, las diferencias son más suaves.</p>
+      <p class="en" lang="en">In English: the Moon's gravity, together with the Sun's, pulls on the oceans, so water levels usually rise and fall about twice a day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Un esquema sencillo de la marea</h2><p>Imagina la Tierra rodeada de agua y la Luna a un lado. <span class="en" lang="en">A simple diagram of the tide.</span></p></div>
+    <div class="tide">
+      <svg viewBox="0 0 700 280" role="img" aria-label="Esquema: la Luna atrae el agua del océano y forma un abultamiento de marea alta en la Tierra">
+        <ellipse cx="260" cy="140" rx="150" ry="118" fill="#9AD3E4"/>
+        <circle cx="260" cy="140" r="96" fill="#5B9A6B"/>
+        <path d="M230 100c20-12 40-6 50 6s-6 26-22 28-34-8-28-34z" fill="#7DB88A"/>
+        <circle cx="610" cy="140" r="44" fill="#E9E5D6"/>
+        <circle cx="596" cy="128" r="8" fill="#D2CDB9"/><circle cx="624" cy="156" r="6" fill="#D2CDB9"/>
+        <path d="M420 140h130" stroke="#0B3C5D" stroke-width="3" stroke-dasharray="6 6"/>
+        <path d="M550 134l14 6-14 6" fill="none" stroke="#0B3C5D" stroke-width="3"/>
+        <g font-family="Hind,sans-serif" font-size="16" fill="#0B3C5D" text-anchor="middle"><text x="260" y="268">Marea alta / High tide</text><text x="610" y="212">Luna / Moon</text><text x="260" y="146" fill="#fff">Tierra</text></g>
+      </svg>
+      <p>El agua se acumula del lado que mira hacia la Luna (y también en el lado opuesto). <span class="en" lang="en">Water gathers on the side facing the Moon, and on the opposite side too.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Las zonas del mar</h2><p>No todo el mar es igual: cada zona tiene su propio ambiente. <span class="en" lang="en">Not all sea is the same.</span></p></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Zona</th><th>Qué es</th><th>Qué vive allí</th></tr></thead>
+        <tbody>
+          <tr><td>Zona intermareal<i lang="en">Intertidal zone</i></td><td>La franja que queda cubierta o al descubierto con la marea</td><td>Cangrejos, mejillones, algas y estrellas de mar</td></tr>
+          <tr><td>Aguas costeras<i lang="en">Coastal waters</i></td><td>El agua cercana a la costa, más cálida y luminosa</td><td>Peces pequeños, praderas marinas y, en algunos lugares, arrecifes</td></tr>
+          <tr><td>Mar abierto<i lang="en">Open ocean</i></td><td>Las aguas lejanas a la costa y de gran profundidad</td><td>Atunes, delfines, tortugas y ballenas</td></tr>
+          <tr><td>Fondo marino<i lang="en">Seafloor</i></td><td>El suelo del océano, desde arenas hasta grandes montañas submarinas</td><td>Gusanos, esponjas, peces de fondo y criaturas de aguas oscuras</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="playa" class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Disfrutar la playa con seguridad</h2><p>Unos buenos hábitos hacen que el baño sea más tranquilo. <span class="en" lang="en">Simple habits for a safer day at the beach.</span></p></div>
+    <div class="safe">
+      <div><h3>Mira las banderas</h3><p>Sigue los colores y las indicaciones de socorristas y señales locales antes de entrar al agua. <span class="en" lang="en">Follow lifeguard flags and local signs.</span></p></div>
+      <div><h3>Conoce las corrientes de resaca</h3><p>Si una corriente te aleja de la orilla, mantén la calma y nada en paralelo a la costa hasta salir de ella. <span class="en" lang="en">Swim parallel to the shore.</span></p></div>
+      <div><h3>No nades solo</h3><p>Es mejor bañarse acompañado y cerca de una zona vigilada, sobre todo con niños. <span class="en" lang="en">Do not swim alone.</span></p></div>
+      <div><h3>Consulta el estado del mar</h3><p>El oleaje, el viento y la marea cambian. Revisa las previsiones locales antes de salir. <span class="en" lang="en">Check local conditions.</span></p></div>
+      <div><h3>Protégete del sol</h3><p>Usa sombra, sombrero y protector solar, y bebe agua con frecuencia. <span class="en" lang="en">Sun protection and water.</span></p></div>
+      <div><h3>Respeta a los animales</h3><p>No toques ni persigas la fauna marina y mira siempre dónde pisas entre las rocas. <span class="en" lang="en">Look, but do not touch.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Tres gestos para cuidar el mar</h2><p>Pequeñas acciones que sí suman. <span class="en" lang="en">Small actions that add up.</span></p></div>
+    <div class="habits">
+      <div class="hb"><h3>Llévate tu basura</h3><p>Lo que dejamos en la arena puede terminar en el agua. Recoge siempre tus residuos.</p><span class="en" lang="en">Take your waste with you.</span></div>
+      <div class="hb"><h3>Reduce el plástico de un solo uso</h3><p>Botellas, bolsas y envases reutilizables ayudan a que lleguen menos plásticos al mar.</p><span class="en" lang="en">Cut single-use plastic.</span></div>
+      <div class="hb"><h3>Observa sin molestar</h3><p>Mirar las pozas de marea sin tocar nada permite que la vida siga su curso.</p><span class="en" lang="en">Observe without disturbing.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Imágenes del mar</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=900&q=80" alt="Océano azul visto desde la costa" loading="lazy"></div><figcaption>El horizonte invita a respirar hondo.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1437719417032-8595fd9e9dc6?auto=format&fit=crop&w=700&q=80" alt="Tortuga marina nadando bajo el agua" loading="lazy"></div><figcaption>La vida marina merece respeto.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=80" alt="Playa de arena con aguas tranquilas" loading="lazy"></div><figcaption>Una playa tranquila al amanecer.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿Marenta vende viajes, excursiones o productos?</summary><p>No. Marenta es un sitio informativo. No vendemos viajes, actividades, equipamiento ni ningún otro producto o servicio. <span class="en" lang="en">Marenta is informational only and sells nothing.</span></p></details>
+    <details><summary>¿Por qué el agua del mar es salada?</summary><p>Los ríos arrastran pequeñas cantidades de sales minerales desde las rocas hasta el mar y, con el tiempo, el agua se evapora y las sales se quedan. <span class="en" lang="en">Rivers carry minerals to the sea; water evaporates and the salts remain.</span></p></details>
+    <details><summary>¿Qué debo hacer si me atrapa una corriente de resaca?</summary><p>Mantén la calma, no luches contra la corriente, nada en paralelo a la orilla hasta salir de ella y pide ayuda a los socorristas si la necesitas. <span class="en" lang="en">Stay calm and swim parallel to the shore.</span></p></details>
+    <details><summary>¿Cuándo es mejor ir a la playa?</summary><p>Depende del lugar y del clima. Consulta las previsiones locales, las horas de marea y las recomendaciones de las autoridades antes de ir. <span class="en" lang="en">It depends; always check local forecasts and tide times.</span></p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Aviso legal / Disclaimer</h3>
+      <p>El contenido de Marenta tiene fines exclusivamente informativos y educativos. No constituye asesoramiento profesional, médico, de seguridad ni de navegación. Las condiciones del mar cambian con rapidez y varían según el lugar; sigue siempre las indicaciones de las autoridades locales y de los servicios de socorrismo, y en caso de emergencia llama a los servicios de emergencia de tu zona. Las imágenes son solo ilustrativas y no representan ni promocionan ningún producto, marca o servicio. Marenta no vende productos ni servicios y no ofrece garantías sobre los resultados de aplicar lo aquí explicado. Puede mostrarse publicidad de terceros, de cuyo contenido no somos responsables.</p>
+      <p lang="en">The content on Marenta is provided for general informational and educational purposes only and is not professional, medical, safety or navigation advice. Sea conditions change quickly and vary by location, so always follow local authorities and lifeguards, and contact local emergency services in an emergency. Images are used for illustration only and do not represent or endorse any product, brand or service. Marenta does not sell products or services and makes no guarantees about results. Third-party advertising may appear on this site, and we are not responsible for its content.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Marenta, inicio">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M6 22c4-5 8-5 12 0s8 5 12 0 4-3 4-3M6 29c4-5 8-5 12 0s8 5 12 0 4-3 4-3" fill="none" stroke="#1CA3C4" stroke-width="2.6" stroke-linecap="round"/><circle cx="26" cy="11" r="3" fill="#FF7F5C"/></svg>
+          <span>Marenta</span>
+        </a>
+        <p>Un espacio de lectura independiente sobre el mar, las mareas y la vida marina. <span lang="en">An independent reading space about the sea.</span></p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Política de privacidad / Privacy Policy</a></li>
+        <li><a href="terms.html">Términos y condiciones / Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Marenta. Todos los derechos reservados. <span lang="en">All rights reserved.</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
